@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="auth_algorithm">
+    <auth_algorithm action="INSERT_OR_UPDATE">
+        <agent_script/>
+        <algorithm>AWSV4Signing</algorithm>
+        <description/>
+        <glide_script display_value="RequestAuthAWSV4Signer">755329e4c3ad3a50ea991d0ed4013135</glide_script>
+        <name>AWS S3 Auth</name>
+        <sys_class_name>auth_algorithm</sys_class_name>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-11-28 03:07:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5283a1e4c3ad3a50ea991d0ed40131bc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AWS S3 Auth</sys_name>
+        <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
+        <sys_update_name>auth_algorithm_5283a1e4c3ad3a50ea991d0ed40131bc</sys_update_name>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-11-28 03:07:48</sys_updated_on>
+    </auth_algorithm>
+    <sys_translated_text action="delete_multiple" query="documentkey=5283a1e4c3ad3a50ea991d0ed40131bc"/>
+</record_update>
