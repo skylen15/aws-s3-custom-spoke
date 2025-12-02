@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="DELETE">
+        <authentication_type>inherit_from_parent</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content>${content}</content>
+        <function_name>Create Bucket</function_name>
+        <http_method>put</http_method>
+        <lock>false</lock>
+        <oauth2_profile/>
+        <protocol_name/>
+        <qualified_name>AWS S3 [ Create Bucket ]</qualified_name>
+        <rest_endpoint>https://${bucket}.s3.amazonaws</rest_endpoint>
+        <rest_message display_value="AWS S3">6c5f5dacc36d3a50ea991d0ed4013182</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-11-28 02:49:33</sys_created_on>
+        <sys_id>508f5dacc36d3a50ea991d0ed40131d3</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Create Bucket</sys_name>
+        <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
+        <sys_update_name>sys_rest_message_fn_508f5dacc36d3a50ea991d0ed40131d3</sys_update_name>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-11-28 08:14:00</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</application>
+        <file_path/>
+        <instance_id>f04d38a8db5a3d582f082a591396191a</instance_id>
+        <instance_name>dev199733</instance_name>
+        <name>sys_rest_message_fn_508f5dacc36d3a50ea991d0ed40131d3</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn"><sys_rest_message_fn action="INSERT_OR_UPDATE"><authentication_type>inherit_from_parent</authentication_type><basic_auth_password/><basic_auth_profile/><basic_auth_user/><content>${content}</content><function_name>Create Bucket</function_name><http_method>put</http_method><lock>false</lock><oauth2_profile/><protocol_name/><qualified_name>AWS S3 [ Create Bucket ]</qualified_name><rest_endpoint>https://${bucket}.s3.amazonaws</rest_endpoint><rest_message display_value="AWS S3">6c5f5dacc36d3a50ea991d0ed4013182</rest_message><sys_class_name>sys_rest_message_fn</sys_class_name><sys_created_by>khoi.lu</sys_created_by><sys_created_on>2025-11-28 02:49:33</sys_created_on><sys_id>508f5dacc36d3a50ea991d0ed40131d3</sys_id><sys_mod_count>3</sys_mod_count><sys_name>Create Bucket</sys_name><sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package><sys_policy/><sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope><sys_update_name>sys_rest_message_fn_508f5dacc36d3a50ea991d0ed40131d3</sys_update_name><sys_updated_by>khoi.lu</sys_updated_by><sys_updated_on>2025-11-28 08:14:00</sys_updated_on><use_basic_auth>false</use_basic_auth><use_mid_server/><use_mutual_auth>false</use_mutual_auth></sys_rest_message_fn></record_update>]]></payload>
+        <payload_hash>-1823853771</payload_hash>
+        <record_name>Create Bucket</record_name>
+        <reverted_from/>
+        <source>9fd5152cc32d3a50ea991d0ed4013155</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-11-28 08:14:00</sys_created_on>
+        <sys_id>f8c9a26cc3e57a50ea991d0ed4013106</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ac986b6080000001</sys_recorded_at>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-11-28 08:14:00</sys_updated_on>
+        <type>HTTP Method</type>
+        <update_guid>38c9a26cece57a508f7afec75eac0805</update_guid>
+        <update_guid_history>38c9a26cece57a508f7afec75eac0805:-1823853771,b67bade4fded3a503e5b94630f3f5e57:-946526584,7aa0e56069ad3a500542941def92f5a6:1134568812,948fd1ec336d3a509043d6d92d441d21:1385034408</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-11-28 08:15:15</sys_created_on>
+        <sys_db_object display_value="" name="sys_rest_message_fn">sys_rest_message_fn</sys_db_object>
+        <sys_id>5ce76fd361d741bcac7ad96e0a1a06c4</sys_id>
+        <sys_metadata>508f5dacc36d3a50ea991d0ed40131d3</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create Bucket</sys_name>
+        <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
+        <sys_scope_delete display_value="">0413a57c23d744c083958e176e57c900</sys_scope_delete>
+        <sys_update_name>sys_rest_message_fn_508f5dacc36d3a50ea991d0ed40131d3</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_fn_508f5dacc36d3a50ea991d0ed40131d3">f8c9a26cc3e57a50ea991d0ed4013106</sys_update_version>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-11-28 08:15:15</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
