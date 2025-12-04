@@ -19,14 +19,17 @@ RequestAuthAWSV4Signer.prototype = Object.extend(new global.RequestAuthInternal(
     custom: function(authAPI) {
         var requestData = authAPI.getHttpRequestData();
         var endpoint = requestData.getEndpoint();
+		var content = requestData.getContent();
+		var headers = requestData.getHeaderMap();
+
         if (this.isDebug) {
-            gs.info("[x_707440_aws_s3.RequestAuthAWSV4Signer] {0} (endpoint)", endpoint);
+            gs.info("[x_707440_aws_s3.RequestAuthAWSV4Signer] Endpoint: {0}, Content: {1}, Headers: {2}", endpoint, content, JSON.stringify(headers));
         }
         var virtualHostStyleReqPattern = /^(?:https?:\/\/)?([a-z0-9.-]+)\.(s3[a-z0-9-]*)\.([a-z0-9-]+)\.amazonaws\.com(?::\d+)?(?:\/.*)?$/i;
 
         var match = endpoint.match(virtualHostStyleReqPattern);
         if (this.isDebug) {
-            gs.info("[x_707440_aws_s3.RequestAuthAWSV4Signer] {0} (match)", match ? JSON.stringify(match) : "");
+            gs.info("[x_707440_aws_s3.RequestAuthAWSV4Signer] Match: {0}", match ? JSON.stringify(match) : "");
         }
 		
         if (!match) {
@@ -45,13 +48,13 @@ RequestAuthAWSV4Signer.prototype = Object.extend(new global.RequestAuthInternal(
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-11-28 03:06:59</sys_created_on>
         <sys_id>755329e4c3ad3a50ea991d0ed4013135</sys_id>
-        <sys_mod_count>4</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_name>RequestAuthAWSV4Signer</sys_name>
         <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name>sys_script_include_755329e4c3ad3a50ea991d0ed4013135</sys_update_name>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-11-28 06:25:52</sys_updated_on>
+        <sys_updated_on>2025-12-03 03:19:28</sys_updated_on>
     </sys_script_include>
 </record_update>

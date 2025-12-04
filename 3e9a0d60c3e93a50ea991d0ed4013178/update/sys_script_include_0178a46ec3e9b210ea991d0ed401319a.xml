@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_707440_aws_s3.RESTHelpers</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>RESTHelpers</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var RESTHelpers = Class.create();
+/**
+ * Parse XML Response from REST API call
+ * @param {string} xmlResponse - The response body from AWS REST API
+ * @returns {{
+ * 		data: Object,
+ * 		message: string
+ * }}
+ */
+RESTHelpers.parseXMLResponse = function(xmlResponse){
+	const jsonResponse = gs.xmlToJSON(xmlResponse);
+    const errMessage = jsonResponse["Error"] ? jsonResponse["Error"]["Message"] : "";
+	return {
+		data: jsonResponse,
+		message: errMessage
+	};
+};
+]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-12-04 04:02:58</sys_created_on>
+        <sys_id>0178a46ec3e9b210ea991d0ed401319a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>RESTHelpers</sys_name>
+        <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
+        <sys_update_name>sys_script_include_0178a46ec3e9b210ea991d0ed401319a</sys_update_name>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-12-04 05:23:17</sys_updated_on>
+    </sys_script_include>
+</record_update>
