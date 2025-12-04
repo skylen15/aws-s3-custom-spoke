@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message">
+    <sys_rest_message action="DELETE">
+        <access>package_private</access>
+        <authentication_type>no_authentication</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <description/>
+        <name>AWS S3</name>
+        <oauth2_profile/>
+        <protocol_name/>
+        <rest_endpoint>https://s3.amazonaws.com</rest_endpoint>
+        <sys_class_name>sys_rest_message</sys_class_name>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-11-28 02:49:33</sys_created_on>
+        <sys_id>6c5f5dacc36d3a50ea991d0ed4013182</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AWS S3</sys_name>
+        <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
+        <sys_update_name>sys_rest_message_6c5f5dacc36d3a50ea991d0ed4013182</sys_update_name>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-11-28 02:49:33</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</application>
+        <file_path/>
+        <instance_id>f04d38a8db5a3d582f082a591396191a</instance_id>
+        <instance_name>dev199733</instance_name>
+        <name>sys_rest_message_6c5f5dacc36d3a50ea991d0ed4013182</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message"><sys_rest_message action="INSERT_OR_UPDATE"><access>package_private</access><authentication_type>no_authentication</authentication_type><basic_auth_password/><basic_auth_profile/><basic_auth_user/><description/><name>AWS S3</name><oauth2_profile/><protocol_name/><rest_endpoint>https://s3.amazonaws.com</rest_endpoint><sys_class_name>sys_rest_message</sys_class_name><sys_created_by>khoi.lu</sys_created_by><sys_created_on>2025-11-28 02:49:33</sys_created_on><sys_id>6c5f5dacc36d3a50ea991d0ed4013182</sys_id><sys_mod_count>0</sys_mod_count><sys_name>AWS S3</sys_name><sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package><sys_policy/><sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope><sys_update_name>sys_rest_message_6c5f5dacc36d3a50ea991d0ed4013182</sys_update_name><sys_updated_by>khoi.lu</sys_updated_by><sys_updated_on>2025-11-28 02:49:33</sys_updated_on><use_basic_auth>false</use_basic_auth><use_mutual_auth>false</use_mutual_auth></sys_rest_message></record_update>]]></payload>
+        <payload_hash>-219448694</payload_hash>
+        <record_name>AWS S3</record_name>
+        <reverted_from/>
+        <source>9fd5152cc32d3a50ea991d0ed4013155</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-11-28 02:49:33</sys_created_on>
+        <sys_id>188fd1ecc36d3a50ea991d0ed4013125</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ac85dabf00000001</sys_recorded_at>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-11-28 02:49:33</sys_updated_on>
+        <type>REST Message</type>
+        <update_guid>948fd1ec9b6d3a50d5bff8d6b3b67624</update_guid>
+        <update_guid_history>948fd1ec9b6d3a50d5bff8d6b3b67624:-219448694</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-11-28 08:15:15</sys_created_on>
+        <sys_db_object display_value="" name="sys_rest_message">sys_rest_message</sys_db_object>
+        <sys_id>35b22b08941445be8c93b1fa7eb555c4</sys_id>
+        <sys_metadata>6c5f5dacc36d3a50ea991d0ed4013182</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AWS S3</sys_name>
+        <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
+        <sys_scope_delete display_value="">0413a57c23d744c083958e176e57c900</sys_scope_delete>
+        <sys_update_name>sys_rest_message_6c5f5dacc36d3a50ea991d0ed4013182</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_6c5f5dacc36d3a50ea991d0ed4013182">188fd1ecc36d3a50ea991d0ed4013125</sys_update_version>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-11-28 08:15:15</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
