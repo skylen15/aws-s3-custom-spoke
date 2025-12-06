@@ -12,32 +12,52 @@
         <script><![CDATA[var RESTHelpers = Class.create();
 /**
  * Parse XML Response from REST API call
- * @param {string} xmlResponse - The response body from AWS REST API
+ * @param {string | null} xmlResponse - The response body from AWS REST API
  * @returns {{
  * 		data: Object,
  * 		message: string
  * }}
  */
-RESTHelpers.parseXMLResponse = function(xmlResponse){
-	const jsonResponse = gs.xmlToJSON(xmlResponse);
+RESTHelpers.parseXMLResponse = function(xmlResponse) {
+    const jsonResponse = gs.xmlToJSON(xmlResponse || "");
+    if (gs.getProperty("x_707440_aws_s3.script_debug_enabled", "false") === "true") {
+        gs.info("[x_707440_aws_s3.RESTHelpers.parseXMLResponse] Response: {0}", jsonResponse);
+    }
     const errMessage = jsonResponse["Error"] ? jsonResponse["Error"]["Message"] : "";
-	return {
-		data: jsonResponse,
-		message: errMessage
-	};
+    return {
+        data: jsonResponse,
+        message: errMessage
+    };
 };
-]]></script>
+
+/**
+ * Get the region of the specific bucket
+ * @param {string} bucketName - The name of Amazon S3 Bucket
+ * @returns {string} Region of the bucket
+ */
+RESTHelpers.getBucketRegion = function(bucketName) {
+    const actionInputs = {};
+    actionInputs["bucket_name"] = inputs.bucketName;
+    const result = sn_fd.FlowAPI
+        .getRunner()
+        .action("x_707440_aws_s3.get_region_of_bucket")
+        .inForeground()
+        .withInputs(actionInputs)
+        .run();
+    const actionOutputs = result.getOutputs();
+    return actionOutputs["bucket_region"];
+};]]></script>
         <sys_class_name>sys_script_include</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 04:02:58</sys_created_on>
         <sys_id>0178a46ec3e9b210ea991d0ed401319a</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_name>RESTHelpers</sys_name>
         <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name>sys_script_include_0178a46ec3e9b210ea991d0ed401319a</sys_update_name>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 05:23:17</sys_updated_on>
+        <sys_updated_on>2025-12-06 06:12:48</sys_updated_on>
     </sys_script_include>
 </record_update>
