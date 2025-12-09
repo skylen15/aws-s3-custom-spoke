@@ -31,7 +31,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>23eebe35c32df290ea991d0ed40131ac</sys_id>
-        <sys_mod_count>86</sys_mod_count>
+        <sys_mod_count>90</sys_mod_count>
         <sys_name>Look up Buckets</sys_name>
         <sys_overrides/>
         <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
@@ -39,7 +39,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_23eebe35c32df290ea991d0ed40131ac</sys_update_name>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:28</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:56:02</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -67,10 +67,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:09:21</sys_created_on>
         <sys_id>4551c3b9c32df290ea991d0ed4013183</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:25</sys_updated_on>
-        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}}}</value>
+        <sys_updated_on>2025-12-09 02:55:59</sys_updated_on>
+        <value>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</value>
         <variable display_value="Action Status">f851c3b9c32df290ea991d0ed4013136</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -190,10 +190,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:09:20</sys_created_on>
         <sys_id>7c5183b9c32df290ea991d0ed40131e1</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:08:36</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:55:58</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=7c5183b9c32df290ea991d0ed40131e1"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -204,16 +204,12 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:09:21</sys_created_on>
         <sys_id>3051c3b9c32df290ea991d0ed401312f</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:08:36</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:55:58</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-    var response = x_707440_aws_s3.RESTHelpers.parseXMLResponse(inputs.response);&#13;
+    var response = x_707440_aws_s3.RESTHelpers.parseXMLResponse(inputs.response, "[Look up Buckets]");&#13;
     outputs.message = response.message;&#13;
-    &#13;
-    if (gs.getProperty("x_707440_aws_s3.script_debug_enabled", "false") === "true"){&#13;
-        gs.info("[x_707440_aws_s3.look_up_buckets] Response: {0}", JSON.stringify(response, null, 2));&#13;
-    }&#13;
 &#13;
     if (inputs.status_code === 200){&#13;
         outputs.names = (response.data["ListAllMyBucketsResult"]["Buckets"]["Bucket"] || []).map(function(item){&#13;
@@ -553,7 +549,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>4a9c5162c3e1f210ea991d0ed40131f0</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>14</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -561,7 +557,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:24</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:55:58</sys_updated_on>
         <type>complex_object_collection</type>
     </sys_complex_object>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
@@ -1194,9 +1190,9 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:19:37</sys_created_on>
         <sys_id>17a383fdc32df290ea991d0ed40131ea</sys_id>
-        <sys_mod_count>31</sys_mod_count>
+        <sys_mod_count>32</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:24</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:55:57</sys_updated_on>
     </sys_hub_action_input_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=17a383fdc32df290ea991d0ed40131ea"/>
     <sys_hub_action_input action="INSERT_OR_UPDATE">
@@ -1517,14 +1513,14 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-05 08:18:50</sys_created_on>
         <sys_id>180eaa36c36d7610ea991d0ed401318f</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:25</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:55:58</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1564,7 +1560,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>9fbc5ff5c3213690ea991d0ed40131cc</sys_id>
-        <sys_mod_count>18</sys_mod_count>
+        <sys_mod_count>19</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -1572,7 +1568,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:25</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:55:58</sys_updated_on>
         <type>complex_object_collection</type>
     </sys_complex_object>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
@@ -1727,14 +1723,14 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:09:21</sys_created_on>
         <sys_id>b051c3b9c32df290ea991d0ed4013145</sys_id>
-        <sys_mod_count>65</sys_mod_count>
+        <sys_mod_count>67</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:25</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:55:58</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -2246,17 +2242,17 @@
     <sys_hub_action_plan action="INSERT_OR_UPDATE">
         <action_id display_value="Look up Buckets">23eebe35c32df290ea991d0ed40131ac</action_id>
         <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"a4b347fdc32df290ea991d0ed40131d0","name":"plan","plan_signature":null}}</plan>
-        <snapshot>e965d747c3a13210ea991d0ed4013111</snapshot>
+        <snapshot>aa7a4ac0c3717610ea991d0ed4013133</snapshot>
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:19:42</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>a4b347fdc32df290ea991d0ed40131d0</sys_id>
-        <sys_mod_count>16</sys_mod_count>
+        <sys_mod_count>17</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:29</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:56:03</sys_updated_on>
     </sys_hub_action_plan>
     <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
@@ -2336,10 +2332,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:19:41</sys_created_on>
         <sys_id>9cb347fdc32df290ea991d0ed4013111</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:27</sys_updated_on>
-        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}}}</value>
+        <sys_updated_on>2025-12-09 02:56:02</sys_updated_on>
+        <value>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</value>
         <variable display_value="Action Status">04b307fdc32df290ea991d0ed40131ca</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=f3a3c3fdc32df290ea991d0ed40131e9"/>
@@ -2853,10 +2849,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:19:40</sys_created_on>
         <sys_id>c0b307fdc32df290ea991d0ed4013195</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:12:53</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:56:01</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=c0b307fdc32df290ea991d0ed4013195"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -2881,16 +2877,12 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:19:40</sys_created_on>
         <sys_id>4cb307fdc32df290ea991d0ed40131c3</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:12:53</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:56:01</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-    var response = x_707440_aws_s3.RESTHelpers.parseXMLResponse(inputs.response);&#13;
+    var response = x_707440_aws_s3.RESTHelpers.parseXMLResponse(inputs.response, "[Look up Buckets]");&#13;
     outputs.message = response.message;&#13;
-    &#13;
-    if (gs.getProperty("x_707440_aws_s3.script_debug_enabled", "false") === "true"){&#13;
-        gs.info("[x_707440_aws_s3.look_up_buckets] Response: {0}", JSON.stringify(response, null, 2));&#13;
-    }&#13;
 &#13;
     if (inputs.status_code === 200){&#13;
         outputs.names = (response.data["ListAllMyBucketsResult"]["Buckets"]["Bucket"] || []).map(function(item){&#13;
@@ -3133,7 +3125,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>4e7d51e2c3e1f210ea991d0ed401316a</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -3141,7 +3133,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:27</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:56:01</sys_updated_on>
         <type>complex_object_collection</type>
     </sys_complex_object>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
@@ -3449,9 +3441,9 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:19:39</sys_created_on>
         <sys_id>33a3c3fdc32df290ea991d0ed40131f8</sys_id>
-        <sys_mod_count>17</sys_mod_count>
+        <sys_mod_count>18</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:26</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:56:01</sys_updated_on>
     </sys_hub_action_input_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=33a3c3fdc32df290ea991d0ed40131f8"/>
     <sys_hub_action_input action="INSERT_OR_UPDATE">
@@ -3719,7 +3711,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>40ccdff5c3213690ea991d0ed401314c</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -3727,7 +3719,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:27</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:56:01</sys_updated_on>
         <type>complex_object_collection</type>
     </sys_complex_object>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
@@ -3969,14 +3961,14 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-05 08:18:53</sys_created_on>
         <sys_id>050e2e36c36d7610ea991d0ed4013135</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:27</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:56:02</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -4069,14 +4061,14 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 07:19:40</sys_created_on>
         <sys_id>80b307fdc32df290ea991d0ed40131d7</sys_id>
-        <sys_mod_count>33</sys_mod_count>
+        <sys_mod_count>35</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 05:49:27</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:56:01</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

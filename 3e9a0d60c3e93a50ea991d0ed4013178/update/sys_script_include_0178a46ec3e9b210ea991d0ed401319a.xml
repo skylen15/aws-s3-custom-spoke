@@ -18,10 +18,10 @@
  * 		message: string
  * }}
  */
-RESTHelpers.parseXMLResponse = function(xmlResponse) {
+RESTHelpers.parseXMLResponse = function(xmlResponse, prefix = "[REST API Call]") {
     const jsonResponse = gs.xmlToJSON(xmlResponse || "");
     if (gs.getProperty("x_707440_aws_s3.script_debug_enabled", "false") === "true") {
-        gs.info("[x_707440_aws_s3.RESTHelpers.parseXMLResponse] Response: {0}", jsonResponse);
+        gs.info("[x_707440_aws_s3.RESTHelpers.parseXMLResponse] {0} Response: {1}", prefix, JSON.stringify(jsonResponse, null, "\t"));
     }
     const errMessage = jsonResponse["Error"] ? jsonResponse["Error"]["Message"] : "";
     return {
@@ -51,13 +51,13 @@ RESTHelpers.getBucketRegion = function(bucketName) {
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 04:02:58</sys_created_on>
         <sys_id>0178a46ec3e9b210ea991d0ed401319a</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_name>RESTHelpers</sys_name>
         <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name>sys_script_include_0178a46ec3e9b210ea991d0ed401319a</sys_update_name>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-06 06:12:48</sys_updated_on>
+        <sys_updated_on>2025-12-09 05:00:52</sys_updated_on>
     </sys_script_include>
 </record_update>

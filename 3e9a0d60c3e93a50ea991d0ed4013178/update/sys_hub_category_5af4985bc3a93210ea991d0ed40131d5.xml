@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_hub_category">
+    <sys_hub_category action="INSERT_OR_UPDATE">
+        <name>Permission Management</name>
+        <order>300</order>
+        <sys_class_name>sys_hub_category</sys_class_name>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-12-06 10:27:17</sys_created_on>
+        <sys_id>5af4985bc3a93210ea991d0ed40131d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Permission Management</sys_name>
+        <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
+        <sys_update_name>sys_hub_category_5af4985bc3a93210ea991d0ed40131d5</sys_update_name>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-12-06 10:27:17</sys_updated_on>
+    </sys_hub_category>
+    <sys_translated_text action="delete_multiple" query="documentkey=5af4985bc3a93210ea991d0ed40131d5"/>
+</record_update>
