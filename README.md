@@ -35,7 +35,7 @@
 
 ### Step 4: Install application with source control
 1. Copy url of this git repo.
-2. Follow this [guide](https://developer.servicenow.com/dev.do#!/learn/learning-plans/zurich/servicenow_application_developer/app_store_learnv2_devenvironment_zurich_importing_an_application_from_source_control)
+2. Follow this [guide](https://developer.servicenow.com/dev.do#!/learn/learning-plans/zurich/servicenow_application_developer/app_store_learnv2_devenvironment_zurich_importing_an_application_from_source_control).
 
 ### Step 5: Create AWS Credentials record
 1. Navigate to All > Connections & Credentials > Connection & Credential Aliases.
@@ -43,12 +43,12 @@
 3. From the Credentials tab, click New.
 4. Select AWS Credentials.
 5. On the form, fill these values.
-| Field       | Value requied |
-| ----------- | ----------- |
-| Name        | Name to uniquely identify the connection record. For example, enter S3 Credentials.|
-| Active      | Select Active to use the credential record.        |
-| Access Key ID |	Access Key ID of your AWS account. |
-| Secret Access Key |	Secret Access Key of your AWS account. |
-| Credential alias |	x_707440_aws_s3.Amazon_S3 |
-| Authentication Algorithm |	Custom authentication algorithm for outbound signing requests. Select AWS S3 Auth. |
+| Field                    | Value required                                                                      |
+|--------------------------|-------------------------------------------------------------------------------------|
+| Name                     | Name to uniquely identify the connection record. For example, enter S3 Credentials. |
+| Active                   | Select Active to use the credential record.                                         |
+| Access Key ID            | Access Key ID of your AWS account created at step 3.                                |
+| Secret Access Key        | Secret Access Key of your AWS account created at step 3.                            |
+| Credential alias         | x_707440_aws_s3.Amazon_S3                                                           |
+| Authentication Algorithm | Custom authentication algorithm for outbound signing requests. Select AWS S3 Auth.  |
 6. Click Submit.
