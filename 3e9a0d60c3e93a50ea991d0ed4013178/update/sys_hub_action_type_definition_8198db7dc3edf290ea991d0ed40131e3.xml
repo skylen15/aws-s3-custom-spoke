@@ -31,7 +31,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>8198db7dc3edf290ea991d0ed40131e3</sys_id>
-        <sys_mod_count>77</sys_mod_count>
+        <sys_mod_count>102</sys_mod_count>
         <sys_name>Look up Objects by Bucket Stream</sys_name>
         <sys_overrides/>
         <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
@@ -39,7 +39,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_8198db7dc3edf290ea991d0ed40131e3</sys_update_name>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:14</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:09</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -65,13 +65,13 @@
         <order>1</order>
         <sys_class_name>sys_variable_value</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-02 09:26:26</sys_created_on>
-        <sys_id>41b0eb31c3613690ea991d0ed40131ae</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_created_on>2025-12-02 08:59:34</sys_created_on>
+        <sys_id>578ad7b1c3213690ea991d0ed40131ec</sys_id>
+        <sys_mod_count>2</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-02 09:26:26</sys_updated_on>
-        <value/>
-        <variable display_value="Status Code">b8b0eb31c3613690ea991d0ed4013182</variable>
+        <sys_updated_on>2025-12-09 02:57:05</sys_updated_on>
+        <value>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</value>
+        <variable display_value="Action Status">9f8ad7b1c3213690ea991d0ed40131bc</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_type_definition</document>
@@ -79,13 +79,13 @@
         <order>1</order>
         <sys_class_name>sys_variable_value</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-02 08:59:34</sys_created_on>
-        <sys_id>578ad7b1c3213690ea991d0ed40131ec</sys_id>
+        <sys_created_on>2025-12-05 08:21:17</sys_created_on>
+        <sys_id>889eee76c36d7610ea991d0ed401316f</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-02 08:59:34</sys_updated_on>
-        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
-        <variable display_value="Action Status">9f8ad7b1c3213690ea991d0ed40131bc</variable>
+        <sys_updated_on>2025-12-05 08:21:17</sys_updated_on>
+        <value/>
+        <variable display_value="Status">809eee76c36d7610ea991d0ed4013140</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_type_definition</document>
@@ -125,6 +125,18 @@
         <sys_updated_on>2025-12-04 07:23:57</sys_updated_on>
         <table>var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3</table>
         <value>{{step[7bdb8f78-536d-4665-aea5-1c970389e15c].objects}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status1</field>
+        <id>8198db7dc3edf290ea991d0ed40131e3</id>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-12-05 08:21:17</sys_created_on>
+        <sys_id>c49eee76c36d7610ea991d0ed401316f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-12-05 08:21:17</sys_updated_on>
+        <table>var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3</table>
+        <value/>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>status_code</field>
@@ -180,10 +192,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 09:26:25</sys_created_on>
         <sys_id>7cb0eb31c3613690ea991d0ed401314b</sys_id>
-        <sys_mod_count>20</sys_mod_count>
+        <sys_mod_count>22</sys_mod_count>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:10</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:05</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=7cb0eb31c3613690ea991d0ed401314b"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -194,17 +206,15 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 09:26:26</sys_created_on>
         <sys_id>34b0eb31c3613690ea991d0ed401317c</sys_id>
-        <sys_mod_count>18</sys_mod_count>
+        <sys_mod_count>20</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:10</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:05</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-    var response = x_707440_aws_s3.RESTHelpers.parseXMLResponse(inputs.response);&#13;
-    if (gs.getProperty("x_707440_aws_s3.script_debug_enabled", "false") === "true"){&#13;
-        gs.info("[x_707440_aws_s3.look_up_objects_by_bucket_stream] Response: {0}", JSON.stringify(response, null, 2));&#13;
-    }&#13;
+    const response = x_707440_aws_s3.RESTHelpers.parseXMLResponse(inputs.response, "[Look up Objects by Bucket Stream]");&#13;
 &#13;
     if (inputs.status_code === 200){&#13;
-        outputs.objects = (response.data)["ListBucketResult"]["Contents"] || [];&#13;
+        const contents = (response.data)["ListBucketResult"]["Contents"] || [];&#13;
+        outputs.objects = Array.isArray(contents) ? contents : [contents];&#13;
     }&#13;
     &#13;
     outputs.message = response.message;&#13;
@@ -534,14 +544,14 @@
         <name>FD0777d926dba1f21071a76283a05cec38</name>
         <namespace>FlowDesigner</namespace>
         <scope_name>3e9a0d60c3e93a50ea991d0ed4013178</scope_name>
-        <serialized_content>{"FlowDesigner:FD0777d926dba1f21071a76283a05cec38":{"$COCollectionField":[{"object":{"LastModified":"String","LastModified.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"LastModified\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"4e3d66f2-60a7-4d56-b4ff-53e04d6ef9be\"}"},"Owner":{"DisplayName":"String","DisplayName.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Display Name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"ed9674d2-1c32-4936-8a11-e0883757ce82\"}"},"ID":"String","ID.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ID\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"5816e1c4-6765-4916-a7da-0a95fe9ded33\"}"}},"Owner.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Owner\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"a2ddf28e-43aa-448c-a196-a8f1ceea841e\"}"},"ETag":"String","ETag.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ETag\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0c4ff30a-e039-4ec4-b817-4399ec820acd\"}"},"Size":"Integer","Size.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Size\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"b281cd5e-f1db-4599-8a14-4e79de6ccab7\"}"},"StorageClass":"String","StorageClass.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"StorageClass\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"e75f0ae4-8b15-4e68-a308-d605178763f6\"}"},"ChecksumAlgorithm":"String","ChecksumAlgorithm.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ChecksumAlgorithm\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"1be97795-cc08-4edf-900a-88caf87fc765\"}"},"RestoreStatus":{"RestoreExpiryDate":"String","RestoreExpiryDate.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Expiry Date\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"ad1b65fc-f2c2-44b2-aede-27cd6cd58919\"}"},"IsRestoreInProgress":"Boolean","IsRestoreInProgress.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"True/False\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"boolean\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Is Restore In Progress\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"e8eec615-b1fe-4ba8-bd88-39d9588bb9f9\"}"}},"RestoreStatus.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Status\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"8c1c63d0-58ba-45a8-9b9f-deec6ff466cb\"}"},"ChecksumType":"String","ChecksumType.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ChecksumType\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"03dad6ed-b462-4e72-b65c-6af20d07b713\"}"},"Key":"String","Key.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Key\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"780a7bd6-d4cb-4b8f-a1a0-1cc196b759bf\"}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD0777d926dba1f21071a76283a05cec38\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FD0777d926dba1f21071a76283a05cec38.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD0777d926dba1f21071a76283a05cec38\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"}}</serialized_content>
+        <serialized_content>{"FlowDesigner:FD0777d926dba1f21071a76283a05cec38":{"$COCollectionField":[{"object":{"LastModified":"String","LastModified.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Last Modified\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"4e3d66f2-60a7-4d56-b4ff-53e04d6ef9be\"}"},"Owner":{"DisplayName":"String","DisplayName.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Display Name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"ed9674d2-1c32-4936-8a11-e0883757ce82\"}"},"ID":"String","ID.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ID\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"5816e1c4-6765-4916-a7da-0a95fe9ded33\"}"}},"Owner.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Owner\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"a2ddf28e-43aa-448c-a196-a8f1ceea841e\"}"},"ETag":"String","ETag.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ETag\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0c4ff30a-e039-4ec4-b817-4399ec820acd\"}"},"Size":"Integer","Size.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Size\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"b281cd5e-f1db-4599-8a14-4e79de6ccab7\"}"},"StorageClass":"String","StorageClass.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Storage Class\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"e75f0ae4-8b15-4e68-a308-d605178763f6\"}"},"ChecksumAlgorithm":"String","ChecksumAlgorithm.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Checksum Algorithm\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"1be97795-cc08-4edf-900a-88caf87fc765\"}"},"RestoreStatus":{"RestoreExpiryDate":"String","RestoreExpiryDate.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Expiry Date\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"ad1b65fc-f2c2-44b2-aede-27cd6cd58919\"}"},"IsRestoreInProgress":"Boolean","IsRestoreInProgress.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"True/False\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"boolean\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Is Restore In Progress\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"e8eec615-b1fe-4ba8-bd88-39d9588bb9f9\"}"}},"RestoreStatus.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Status\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"8c1c63d0-58ba-45a8-9b9f-deec6ff466cb\"}"},"ChecksumType":"String","ChecksumType.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Checksum Type\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"03dad6ed-b462-4e72-b65c-6af20d07b713\"}"},"Key":"String","Key.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Key\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"780a7bd6-d4cb-4b8f-a1a0-1cc196b759bf\"}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD0777d926dba1f21071a76283a05cec38\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FD0777d926dba1f21071a76283a05cec38.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD0777d926dba1f21071a76283a05cec38\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceUiUniqueId\":\"\",\"sourceType\":\"\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"}}</serialized_content>
         <sys_class_name>sys_complex_object</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 07:22:22</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>0b77d926c3a1f210ea991d0ed4013138</sys_id>
-        <sys_mod_count>8</sys_mod_count>
+        <sys_mod_count>15</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -549,7 +559,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:10</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:04</sys_updated_on>
         <type>complex_object_collection</type>
     </sys_complex_object>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
@@ -1080,10 +1090,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 05:38:04</sys_created_on>
         <sys_id>d39f3caec3adb210ea991d0ed40131c3</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 05:38:04</sys_updated_on>
+        <sys_updated_on>2025-12-06 05:16:48</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=d39f3caec3adb210ea991d0ed40131c3"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1108,15 +1118,11 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 05:38:04</sys_created_on>
         <sys_id>a39f3caec3adb210ea991d0ed40131ef</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 05:38:04</sys_updated_on>
+        <sys_updated_on>2025-12-06 05:16:48</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-    var actionInputs = {};&#13;
-    actionInputs["bucket_name"] = inputs.bucketName;  &#13;
-    var result = sn_fd.FlowAPI.getRunner().action("x_707440_aws_s3.get_region_of_bucket").inForeground().withInputs(actionInputs).run();&#13;
-    var actionOutputs = result.getOutputs();&#13;
-    outputs.bucket_region = actionOutputs["bucket_region"];&#13;
+    outputs.bucket_region = x_707440_aws_s3.RESTHelpers.getBucketRegion(inputs.bucketName);&#13;
 })(inputs, outputs);&#13;
 </value>
         <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
@@ -1225,14 +1231,14 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 05:38:04</sys_created_on>
         <sys_id>5f9f3caec3adb210ea991d0ed40131ca</sys_id>
-        <sys_mod_count>34</sys_mod_count>
+        <sys_mod_count>41</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:09</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:04</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1697,9 +1703,9 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 08:59:32</sys_created_on>
         <sys_id>c78a97b1c3213690ea991d0ed40131db</sys_id>
-        <sys_mod_count>42</sys_mod_count>
+        <sys_mod_count>49</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:09</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:03</sys_updated_on>
     </sys_hub_action_input_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=c78a97b1c3213690ea991d0ed40131db"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1884,20 +1890,20 @@
         <xml_view>false</xml_view>
     </sys_hub_action_input>
     <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=cb8a97b1c3213690ea991d0ed40131ef"/>
-    <sys_hub_action_output action="delete_multiple" query="model=8198db7dc3edf290ea991d0ed40131e3^sys_idNOT IN4dd7c9a2c321f210ea991d0ed40131ef,538ad7b1c3213690ea991d0ed40131c4,9f8ad7b1c3213690ea991d0ed40131bc,b8b0eb31c3613690ea991d0ed4013182,c1b0eb31c3613690ea991d0ed401318e"/>
+    <sys_hub_action_output action="delete_multiple" query="model=8198db7dc3edf290ea991d0ed40131e3^sys_idNOT IN4dd7c9a2c321f210ea991d0ed40131ef,538ad7b1c3213690ea991d0ed40131c4,809eee76c36d7610ea991d0ed4013140,9f8ad7b1c3213690ea991d0ed40131bc,c1b0eb31c3613690ea991d0ed401318e"/>
     <sys_complex_object action="INSERT_OR_UPDATE">
         <label/>
         <name>FD764b596eb5a1f210eaadb17fdc6a1a60</name>
         <namespace>FlowDesigner</namespace>
         <scope_name>3e9a0d60c3e93a50ea991d0ed4013178</scope_name>
-        <serialized_content>{"FlowDesigner:FD764b596eb5a1f210eaadb17fdc6a1a60":{"$COCollectionField":[{"object":{"LastModified":"String","LastModified.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"LastModified\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"4e3d66f2-60a7-4d56-b4ff-53e04d6ef9be\"}"},"Owner":{"DisplayName":"String","DisplayName.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Display Name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"ed9674d2-1c32-4936-8a11-e0883757ce82\"}"},"ID":"String","ID.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ID\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"5816e1c4-6765-4916-a7da-0a95fe9ded33\"}"}},"Owner.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Owner\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"a2ddf28e-43aa-448c-a196-a8f1ceea841e\"}"},"ETag":"String","ETag.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ETag\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0c4ff30a-e039-4ec4-b817-4399ec820acd\"}"},"Size":"Integer","Size.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Size\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"b281cd5e-f1db-4599-8a14-4e79de6ccab7\"}"},"StorageClass":"String","StorageClass.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"StorageClass\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"e75f0ae4-8b15-4e68-a308-d605178763f6\"}"},"ChecksumAlgorithm":"String","ChecksumAlgorithm.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ChecksumAlgorithm\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"1be97795-cc08-4edf-900a-88caf87fc765\"}"},"RestoreStatus":{"RestoreExpiryDate":"String","RestoreExpiryDate.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Expiry Date\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"ad1b65fc-f2c2-44b2-aede-27cd6cd58919\"}"},"IsRestoreInProgress":"Boolean","IsRestoreInProgress.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"True/False\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"boolean\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Is Restore In Progress\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"e8eec615-b1fe-4ba8-bd88-39d9588bb9f9\"}"}},"RestoreStatus.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Status\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"8c1c63d0-58ba-45a8-9b9f-deec6ff466cb\"}"},"ChecksumType":"String","ChecksumType.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ChecksumType\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"03dad6ed-b462-4e72-b65c-6af20d07b713\"}"},"Key":"String","Key.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Key\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"780a7bd6-d4cb-4b8f-a1a0-1cc196b759bf\"}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"7bdb8f78-536d-4665-aea5-1c970389e15c\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"ba4d71b9-f869-4e83-ad7a-09f9208a00d6\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD764b596eb5a1f210eaadb17fdc6a1a60\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"5\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FD764b596eb5a1f210eaadb17fdc6a1a60.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"7bdb8f78-536d-4665-aea5-1c970389e15c\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"ba4d71b9-f869-4e83-ad7a-09f9208a00d6\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD764b596eb5a1f210eaadb17fdc6a1a60\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"5\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"}}</serialized_content>
+        <serialized_content>{"FlowDesigner:FD764b596eb5a1f210eaadb17fdc6a1a60":{"$COCollectionField":[{"object":{"LastModified":"String","LastModified.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Last Modified\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"4e3d66f2-60a7-4d56-b4ff-53e04d6ef9be\"}"},"Owner":{"DisplayName":"String","DisplayName.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Display Name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"ed9674d2-1c32-4936-8a11-e0883757ce82\"}"},"ID":"String","ID.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ID\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"5816e1c4-6765-4916-a7da-0a95fe9ded33\"}"}},"Owner.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Owner\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"a2ddf28e-43aa-448c-a196-a8f1ceea841e\"}"},"ETag":"String","ETag.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ETag\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0c4ff30a-e039-4ec4-b817-4399ec820acd\"}"},"Size":"Integer","Size.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Size\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"b281cd5e-f1db-4599-8a14-4e79de6ccab7\"}"},"StorageClass":"String","StorageClass.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Storage Class\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"e75f0ae4-8b15-4e68-a308-d605178763f6\"}"},"ChecksumAlgorithm":"String","ChecksumAlgorithm.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Checksum Algorithm\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"1be97795-cc08-4edf-900a-88caf87fc765\"}"},"RestoreStatus":{"RestoreExpiryDate":"String","RestoreExpiryDate.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Expiry Date\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"ad1b65fc-f2c2-44b2-aede-27cd6cd58919\"}"},"IsRestoreInProgress":"Boolean","IsRestoreInProgress.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"True/False\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"boolean\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Is Restore In Progress\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"e8eec615-b1fe-4ba8-bd88-39d9588bb9f9\"}"}},"RestoreStatus.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Status\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"8c1c63d0-58ba-45a8-9b9f-deec6ff466cb\"}"},"ChecksumType":"String","ChecksumType.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Checksum Type\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"03dad6ed-b462-4e72-b65c-6af20d07b713\"}"},"Key":"String","Key.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Key\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"780a7bd6-d4cb-4b8f-a1a0-1cc196b759bf\"}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"7bdb8f78-536d-4665-aea5-1c970389e15c\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"ba4d71b9-f869-4e83-ad7a-09f9208a00d6\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD764b596eb5a1f210eaadb17fdc6a1a60\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"5\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FD764b596eb5a1f210eaadb17fdc6a1a60.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"7bdb8f78-536d-4665-aea5-1c970389e15c\",\"choiceOption\":\"\",\"default_value\":\"\",\"child_hint\":\"\",\"child_maxsize\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"ba4d71b9-f869-4e83-ad7a-09f9208a00d6\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD764b596eb5a1f210eaadb17fdc6a1a60\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_defaultValue\":\"\",\"child_type\":\"object\",\"order\":\"5\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"}}</serialized_content>
         <sys_class_name>sys_complex_object</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 07:39:00</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>7a4b596ec3a1f210ea991d0ed4013160</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -1905,7 +1911,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:10</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:05</sys_updated_on>
         <type>complex_object_collection</type>
     </sys_complex_object>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
@@ -2060,14 +2066,14 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 08:59:33</sys_created_on>
         <sys_id>538ad7b1c3213690ea991d0ed40131c4</sys_id>
-        <sys_mod_count>81</sys_mod_count>
+        <sys_mod_count>95</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:11</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:05</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -2082,6 +2088,106 @@
     </sys_hub_action_output>
     <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=538ad7b1c3213690ea991d0ed40131c4"/>
     <sys_hub_input_scripts action="delete_multiple" query="instance=538ad7b1c3213690ea991d0ed40131c4"/>
+    <sys_hub_action_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=choice,uiTypeLabel=Choice,uiUniqueId=034b036b-c02a-463b-b8a9-b87c6c41fc1b</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice>1</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>success</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>status1</element>
+        <element_prototype/>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_link/>
+        <internal_type display_value="Choice">choice</internal_type>
+        <label>Status</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Look up Objects by Bucket Stream">8198db7dc3edf290ea991d0ed40131e3</model>
+        <model_id>8198db7dc3edf290ea991d0ed40131e3</model_id>
+        <model_table>sys_hub_action_type_definition</model_table>
+        <name>var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_action_output</sys_class_name>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-12-05 08:21:17</sys_created_on>
+        <sys_id>809eee76c36d7610ea991d0ed4013140</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-12-09 02:57:05</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_action_output>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=809eee76c36d7610ea991d0ed4013140"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=809eee76c36d7610ea991d0ed4013140^sys_idNOT IN4c9eee76c36d7610ea991d0ed401316d"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>status1</input_name>
+        <instance>809eee76c36d7610ea991d0ed4013140</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"status1":{"scriptActive":true,"script":"return fd_data._2__list_objects.status_code \u003d\u003d 200 ? \"success\" : \"error\";"}}</script>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-12-05 08:21:17</sys_created_on>
+        <sys_id>4c9eee76c36d7610ea991d0ed401316d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-12-06 05:49:55</sys_updated_on>
+    </sys_hub_input_scripts>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -2169,93 +2275,6 @@
     </sys_hub_action_output>
     <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9f8ad7b1c3213690ea991d0ed40131bc"/>
     <sys_hub_input_scripts action="delete_multiple" query="instance=9f8ad7b1c3213690ea991d0ed40131bc"/>
-    <sys_hub_action_output action="INSERT_OR_UPDATE">
-        <active>true</active>
-        <array>false</array>
-        <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=034b036b-c02a-463b-b8a9-b87c6c41fc1b</attributes>
-        <audit>false</audit>
-        <calculation><![CDATA[(function calculatedFieldValue(current) {
-
-	// Add your code here
-	return '';  // return the calculated value
-
-})(current);]]></calculation>
-        <choice/>
-        <choice_field/>
-        <choice_table/>
-        <column_label/>
-        <comments/>
-        <create_roles/>
-        <default_value/>
-        <defaultsort/>
-        <delete_roles/>
-        <dependent/>
-        <dependent_on_field/>
-        <display>false</display>
-        <dynamic_creation>false</dynamic_creation>
-        <dynamic_creation_script/>
-        <dynamic_default_value/>
-        <dynamic_ref_qual/>
-        <element>status_code</element>
-        <element_prototype display_value="Status Code" element="status_code" name="var__m_sys_flow_step_definition_output_07a762fb47222200b4fad7527c9a7129">a053077347622200b4fad7527c9a716e</element_prototype>
-        <element_reference>false</element_reference>
-        <foreign_database/>
-        <formula/>
-        <function_definition/>
-        <function_field>false</function_field>
-        <help/>
-        <hint/>
-        <internal_link/>
-        <internal_type display_value="Integer">integer</internal_type>
-        <label>Status Code</label>
-        <mandatory>false</mandatory>
-        <max_length>40</max_length>
-        <model display_value="Look up Objects by Bucket Stream">8198db7dc3edf290ea991d0ed40131e3</model>
-        <model_id>8198db7dc3edf290ea991d0ed40131e3</model_id>
-        <model_table>sys_hub_action_type_definition</model_table>
-        <name>var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3</name>
-        <next_element/>
-        <order>1</order>
-        <primary>false</primary>
-        <read_only>false</read_only>
-        <read_roles/>
-        <reference/>
-        <reference_cascade_rule/>
-        <reference_floats>false</reference_floats>
-        <reference_key/>
-        <reference_qual/>
-        <reference_qual_condition/>
-        <reference_type/>
-        <sizeclass/>
-        <spell_check>false</spell_check>
-        <staged>false</staged>
-        <sys_class_name>sys_hub_action_output</sys_class_name>
-        <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-02 09:26:26</sys_created_on>
-        <sys_id>b8b0eb31c3613690ea991d0ed4013182</sys_id>
-        <sys_mod_count>75</sys_mod_count>
-        <sys_name/>
-        <sys_package/>
-        <sys_policy/>
-        <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
-        <sys_update_name/>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:11</sys_updated_on>
-        <table_reference>false</table_reference>
-        <text_index>false</text_index>
-        <unique>false</unique>
-        <use_dependent_field>false</use_dependent_field>
-        <use_dynamic_default>false</use_dynamic_default>
-        <use_reference_qualifier>simple</use_reference_qualifier>
-        <virtual>false</virtual>
-        <virtual_type>script</virtual_type>
-        <widget/>
-        <write_roles/>
-        <xml_view>false</xml_view>
-    </sys_hub_action_output>
-    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b8b0eb31c3613690ea991d0ed4013182"/>
-    <sys_hub_input_scripts action="delete_multiple" query="instance=b8b0eb31c3613690ea991d0ed4013182"/>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -2388,21 +2407,7 @@
         <sys_updated_by>khoi.lu</sys_updated_by>
         <sys_updated_on>2025-12-02 08:59:34</sys_updated_on>
     </sys_hub_action_status_metadata>
-    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=5b8ad7b1c3213690ea991d0ed40131ee^sys_idNOT IN89b0eb31c3613690ea991d0ed40131b1"/>
-    <sys_hub_status_condition action="INSERT_OR_UPDATE">
-        <action_status_metadata_id display_value="Created 02/12/2025 15:59:34">5b8ad7b1c3213690ea991d0ed40131ee</action_status_metadata_id>
-        <condition>{{step[e5f06b02-dee8-4fb9-b07e-3136d97b3756].status_code}}!=200</condition>
-        <dont_treat_as_error>false</dont_treat_as_error>
-        <label>Calling API fails</label>
-        <order>1</order>
-        <status>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{\\\"code\\\":\\\"{{step[e5f06b02-dee8-4fb9-b07e-3136d97b3756].status_code}}\\\"}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{\\\"message\\\":\\\"{{step[7bdb8f78-536d-4665-aea5-1c970389e15c].message}}\\\"}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</status>
-        <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-02 09:26:26</sys_created_on>
-        <sys_id>89b0eb31c3613690ea991d0ed40131b1</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 03:55:28</sys_updated_on>
-    </sys_hub_status_condition>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=5b8ad7b1c3213690ea991d0ed40131ee"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>delimiter</element>
         <help/>
@@ -2634,17 +2639,17 @@
         <url_target/>
     </sys_documentation>
     <sys_documentation action="INSERT_OR_UPDATE">
-        <element>status_code</element>
+        <element>status1</element>
         <help/>
         <hint/>
-        <label>Status Code</label>
+        <label>Status</label>
         <language>en</language>
         <name>var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3</name>
         <plural/>
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-02 09:26:26</sys_created_on>
-        <sys_id>78b0eb31c3613690ea991d0ed4013188</sys_id>
+        <sys_created_on>2025-12-05 08:21:17</sys_created_on>
+        <sys_id>c09eee76c36d7610ea991d0ed401314c</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
@@ -2652,7 +2657,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-02 09:26:26</sys_updated_on>
+        <sys_updated_on>2025-12-05 08:21:17</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
@@ -2679,22 +2684,84 @@
         <url/>
         <url_target/>
     </sys_documentation>
-    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3^sys_idNOT IN17ed0f07c3613210ea991d0ed4013127,849eee76c36d7610ea991d0ed4013147,c09eee76c36d7610ea991d0ed4013145"/>
+    <sys_choice field="status1" table="var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3">
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status1</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>-- None --</label>
+            <language>en</language>
+            <name>var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>khoi.lu</sys_created_by>
+            <sys_created_on>2025-12-06 05:16:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>17ed0f07c3613210ea991d0ed4013127</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>khoi.lu</sys_updated_by>
+            <sys_updated_on>2025-12-06 05:16:49</sys_updated_on>
+            <value/>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status1</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Error</label>
+            <language>en</language>
+            <name>var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>khoi.lu</sys_created_by>
+            <sys_created_on>2025-12-05 08:21:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>849eee76c36d7610ea991d0ed4013147</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>khoi.lu</sys_updated_by>
+            <sys_updated_on>2025-12-05 08:21:17</sys_updated_on>
+            <value>error</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status1</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Success</label>
+            <language>en</language>
+            <name>var__m_sys_hub_action_output_8198db7dc3edf290ea991d0ed40131e3</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>khoi.lu</sys_created_by>
+            <sys_created_on>2025-12-05 08:21:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c09eee76c36d7610ea991d0ed4013145</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>khoi.lu</sys_updated_by>
+            <sys_updated_on>2025-12-05 08:21:17</sys_updated_on>
+            <value>success</value>
+        </sys_choice>
+    </sys_choice>
     <sys_hub_action_plan action="delete_multiple" query="action_id=8198db7dc3edf290ea991d0ed40131e3^sys_idNOT INc19a9bb1c3213690ea991d0ed40131c5"/>
     <sys_hub_action_plan action="INSERT_OR_UPDATE">
         <action_id display_value="Look up Objects by Bucket Stream">8198db7dc3edf290ea991d0ed40131e3</action_id>
         <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"c19a9bb1c3213690ea991d0ed40131c5","name":"plan","plan_signature":null}}</plan>
-        <snapshot>d4d36d26c325f210ea991d0ed4013184</snapshot>
+        <snapshot>feba0604c3717610ea991d0ed4013116</snapshot>
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 08:59:41</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c19a9bb1c3213690ea991d0ed40131c5</sys_id>
-        <sys_mod_count>8</sys_mod_count>
+        <sys_mod_count>14</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:15</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:10</sys_updated_on>
     </sys_hub_action_plan>
     <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
@@ -2746,10 +2813,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 08:59:40</sys_created_on>
         <sys_id>349a9bb1c3213690ea991d0ed4013141</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-02 08:59:40</sys_updated_on>
-        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
+        <sys_updated_on>2025-12-09 02:57:08</sys_updated_on>
+        <value>{"version":"1.0","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</value>
         <variable display_value="Action Status">789a9bb1c3213690ea991d0ed401311e</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -2758,13 +2825,13 @@
         <order>1</order>
         <sys_class_name>sys_variable_value</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-02 09:26:29</sys_created_on>
-        <sys_id>adb06f31c3613690ea991d0ed401313a</sys_id>
+        <sys_created_on>2025-12-05 08:21:21</sys_created_on>
+        <sys_id>419e62b6c36d7610ea991d0ed4013167</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-02 09:26:29</sys_updated_on>
+        <sys_updated_on>2025-12-05 08:21:21</sys_updated_on>
         <value/>
-        <variable display_value="Status Code">e9b02f31c3613690ea991d0ed40131ea</variable>
+        <variable display_value="Status">bc9e62b6c36d7610ea991d0ed401311d</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
         <document>sys_hub_action_type_snapshot</document>
@@ -2804,6 +2871,18 @@
         <sys_updated_on>2025-12-04 07:39:04</sys_updated_on>
         <table>var__m_sys_hub_action_output_e09a5bb1c3213690ea991d0ed4013156</table>
         <value>{{step[7bdb8f78-536d-4665-aea5-1c970389e15c].objects}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status1</field>
+        <id>e09a5bb1c3213690ea991d0ed4013156</id>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-12-05 08:21:21</sys_created_on>
+        <sys_id>8d9e62b6c36d7610ea991d0ed4013166</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-12-05 08:21:21</sys_updated_on>
+        <table>var__m_sys_hub_action_output_e09a5bb1c3213690ea991d0ed4013156</table>
+        <value/>
     </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>status_code</field>
@@ -2859,10 +2938,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 05:57:17</sys_created_on>
         <sys_id>3804016ac3edb210ea991d0ed401310f</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 05:57:17</sys_updated_on>
+        <sys_updated_on>2025-12-06 05:16:51</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=3804016ac3edb210ea991d0ed401310f"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -2873,15 +2952,11 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 05:57:17</sys_created_on>
         <sys_id>3404016ac3edb210ea991d0ed401313c</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 05:57:17</sys_updated_on>
+        <sys_updated_on>2025-12-06 05:16:51</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-    var actionInputs = {};&#13;
-    actionInputs["bucket_name"] = inputs.bucketName;  &#13;
-    var result = sn_fd.FlowAPI.getRunner().action("x_707440_aws_s3.get_region_of_bucket").inForeground().withInputs(actionInputs).run();&#13;
-    var actionOutputs = result.getOutputs();&#13;
-    outputs.bucket_region = actionOutputs["bucket_region"];&#13;
+    outputs.bucket_region = x_707440_aws_s3.RESTHelpers.getBucketRegion(inputs.bucketName);&#13;
 })(inputs, outputs);&#13;
 </value>
         <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
@@ -3149,10 +3224,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 09:26:28</sys_created_on>
         <sys_id>a1b02f31c3613690ea991d0ed40131b5</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:14</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:08</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=a1b02f31c3613690ea991d0ed40131b5"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -3163,17 +3238,15 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 09:26:28</sys_created_on>
         <sys_id>25b02f31c3613690ea991d0ed40131e4</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:14</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:08</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-    var response = x_707440_aws_s3.RESTHelpers.parseXMLResponse(inputs.response);&#13;
-    if (gs.getProperty("x_707440_aws_s3.script_debug_enabled", "false") === "true"){&#13;
-        gs.info("[x_707440_aws_s3.look_up_objects_by_bucket_stream] Response: {0}", JSON.stringify(response, null, 2));&#13;
-    }&#13;
+    const response = x_707440_aws_s3.RESTHelpers.parseXMLResponse(inputs.response, "[Look up Objects by Bucket Stream]");&#13;
 &#13;
     if (inputs.status_code === 200){&#13;
-        outputs.objects = (response.data)["ListBucketResult"]["Contents"] || [];&#13;
+        const contents = (response.data)["ListBucketResult"]["Contents"] || [];&#13;
+        outputs.objects = Array.isArray(contents) ? contents : [contents];&#13;
     }&#13;
     &#13;
     outputs.message = response.message;&#13;
@@ -3420,14 +3493,14 @@
         <name>FDaf4b996ed7a1f210027ebfdaa1fae5f8</name>
         <namespace>FlowDesigner</namespace>
         <scope_name>3e9a0d60c3e93a50ea991d0ed4013178</scope_name>
-        <serialized_content>{"FlowDesigner:FDaf4b996ed7a1f210027ebfdaa1fae5f8":{"$COCollectionField":[{"object":{"LastModified":"String","LastModified.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"LastModified\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"4e3d66f2-60a7-4d56-b4ff-53e04d6ef9be\"}"},"Owner":{"DisplayName":"String","DisplayName.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Display Name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"ed9674d2-1c32-4936-8a11-e0883757ce82\"}"},"ID":"String","ID.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ID\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"5816e1c4-6765-4916-a7da-0a95fe9ded33\"}"}},"Owner.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Owner\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"a2ddf28e-43aa-448c-a196-a8f1ceea841e\"}"},"ETag":"String","ETag.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ETag\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0c4ff30a-e039-4ec4-b817-4399ec820acd\"}"},"Size":"Integer","Size.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Size\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"b281cd5e-f1db-4599-8a14-4e79de6ccab7\"}"},"StorageClass":"String","StorageClass.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"StorageClass\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"e75f0ae4-8b15-4e68-a308-d605178763f6\"}"},"ChecksumAlgorithm":"String","ChecksumAlgorithm.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ChecksumAlgorithm\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"1be97795-cc08-4edf-900a-88caf87fc765\"}"},"RestoreStatus":{"RestoreExpiryDate":"String","RestoreExpiryDate.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Expiry Date\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"ad1b65fc-f2c2-44b2-aede-27cd6cd58919\"}"},"IsRestoreInProgress":"Boolean","IsRestoreInProgress.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"True/False\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"boolean\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Is Restore In Progress\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"e8eec615-b1fe-4ba8-bd88-39d9588bb9f9\"}"}},"RestoreStatus.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Status\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"8c1c63d0-58ba-45a8-9b9f-deec6ff466cb\"}"},"ChecksumType":"String","ChecksumType.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ChecksumType\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"03dad6ed-b462-4e72-b65c-6af20d07b713\"}"},"Key":"String","Key.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Key\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"780a7bd6-d4cb-4b8f-a1a0-1cc196b759bf\"}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FDaf4b996ed7a1f210027ebfdaa1fae5f8\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FDaf4b996ed7a1f210027ebfdaa1fae5f8.$type_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FDaf4b996ed7a1f210027ebfdaa1fae5f8\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"}}</serialized_content>
+        <serialized_content>{"FlowDesigner:FDaf4b996ed7a1f210027ebfdaa1fae5f8":{"$COCollectionField":[{"object":{"LastModified":"String","LastModified.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Last Modified\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"4e3d66f2-60a7-4d56-b4ff-53e04d6ef9be\"}"},"Owner":{"DisplayName":"String","DisplayName.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Display Name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"ed9674d2-1c32-4936-8a11-e0883757ce82\"}"},"ID":"String","ID.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ID\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"5816e1c4-6765-4916-a7da-0a95fe9ded33\"}"}},"Owner.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Owner\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"a2ddf28e-43aa-448c-a196-a8f1ceea841e\"}"},"ETag":"String","ETag.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ETag\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0c4ff30a-e039-4ec4-b817-4399ec820acd\"}"},"Size":"Integer","Size.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Size\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"b281cd5e-f1db-4599-8a14-4e79de6ccab7\"}"},"StorageClass":"String","StorageClass.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Storage Class\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"e75f0ae4-8b15-4e68-a308-d605178763f6\"}"},"ChecksumAlgorithm":"String","ChecksumAlgorithm.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Checksum Algorithm\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"1be97795-cc08-4edf-900a-88caf87fc765\"}"},"RestoreStatus":{"RestoreExpiryDate":"String","RestoreExpiryDate.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Expiry Date\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"ad1b65fc-f2c2-44b2-aede-27cd6cd58919\"}"},"IsRestoreInProgress":"Boolean","IsRestoreInProgress.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"True/False\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"boolean\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Is Restore In Progress\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"e8eec615-b1fe-4ba8-bd88-39d9588bb9f9\"}"}},"RestoreStatus.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Status\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"8c1c63d0-58ba-45a8-9b9f-deec6ff466cb\"}"},"ChecksumType":"String","ChecksumType.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Checksum Type\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"03dad6ed-b462-4e72-b65c-6af20d07b713\"}"},"Key":"String","Key.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Key\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"780a7bd6-d4cb-4b8f-a1a0-1cc196b759bf\"}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FDaf4b996ed7a1f210027ebfdaa1fae5f8\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FDaf4b996ed7a1f210027ebfdaa1fae5f8.$type_facets":{"SimpleMapFacet":"{\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FDaf4b996ed7a1f210027ebfdaa1fae5f8\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"2\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"}}</serialized_content>
         <sys_class_name>sys_complex_object</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 07:39:03</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>a34b996ec3a1f210ea991d0ed40131f9</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -3435,7 +3508,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:14</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:08</sys_updated_on>
         <type>complex_object_collection</type>
     </sys_complex_object>
     <sys_hub_step_ext_output action="INSERT_OR_UPDATE">
@@ -4292,9 +4365,9 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 08:59:39</sys_created_on>
         <sys_id>609a5bb1c3213690ea991d0ed4013165</sys_id>
-        <sys_mod_count>10</sys_mod_count>
+        <sys_mod_count>16</sys_mod_count>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:13</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:07</sys_updated_on>
     </sys_hub_action_input_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=609a5bb1c3213690ea991d0ed4013165"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -4563,7 +4636,7 @@
         <xml_view>false</xml_view>
     </sys_hub_action_input>
     <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=fc9a5bb1c3213690ea991d0ed4013178"/>
-    <sys_hub_action_output action="delete_multiple" query="model=e09a5bb1c3213690ea991d0ed4013156^sys_idNOT IN61b02f31c3613690ea991d0ed40131f6,789a9bb1c3213690ea991d0ed401311e,789a9bb1c3213690ea991d0ed4013125,8d04016ac3edb210ea991d0ed40131f8,e9b02f31c3613690ea991d0ed40131ea"/>
+    <sys_hub_action_output action="delete_multiple" query="model=e09a5bb1c3213690ea991d0ed4013156^sys_idNOT IN61b02f31c3613690ea991d0ed40131f6,789a9bb1c3213690ea991d0ed401311e,789a9bb1c3213690ea991d0ed4013125,8d04016ac3edb210ea991d0ed40131f8,bc9e62b6c36d7610ea991d0ed401311d"/>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
         <active>true</active>
         <array>false</array>
@@ -4803,14 +4876,14 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-02 08:59:40</sys_created_on>
         <sys_id>789a9bb1c3213690ea991d0ed4013125</sys_id>
-        <sys_mod_count>17</sys_mod_count>
+        <sys_mod_count>29</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:14</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:08</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -4830,14 +4903,14 @@
         <name>FD4504016a13edb21086ae757cecf330dc</name>
         <namespace>FlowDesigner</namespace>
         <scope_name>3e9a0d60c3e93a50ea991d0ed4013178</scope_name>
-        <serialized_content>{"FlowDesigner:FD4504016a13edb21086ae757cecf330dc":{"$COCollectionField":[{"object":{"LastModified":"String","LastModified.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"LastModified\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"4e3d66f2-60a7-4d56-b4ff-53e04d6ef9be\"}"},"Owner":{"DisplayName":"String","DisplayName.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Display Name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"ed9674d2-1c32-4936-8a11-e0883757ce82\"}"},"ID":"String","ID.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ID\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"5816e1c4-6765-4916-a7da-0a95fe9ded33\"}"}},"Owner.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Owner\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"a2ddf28e-43aa-448c-a196-a8f1ceea841e\"}"},"ETag":"String","ETag.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ETag\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0c4ff30a-e039-4ec4-b817-4399ec820acd\"}"},"Size":"Integer","Size.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Size\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"b281cd5e-f1db-4599-8a14-4e79de6ccab7\"}"},"StorageClass":"String","StorageClass.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"StorageClass\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"e75f0ae4-8b15-4e68-a308-d605178763f6\"}"},"ChecksumAlgorithm":"String","ChecksumAlgorithm.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ChecksumAlgorithm\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"1be97795-cc08-4edf-900a-88caf87fc765\"}"},"RestoreStatus":{"RestoreExpiryDate":"String","RestoreExpiryDate.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Expiry Date\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"ad1b65fc-f2c2-44b2-aede-27cd6cd58919\"}"},"IsRestoreInProgress":"Boolean","IsRestoreInProgress.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"True/False\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"boolean\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Is Restore In Progress\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"e8eec615-b1fe-4ba8-bd88-39d9588bb9f9\"}"}},"RestoreStatus.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Status\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"8c1c63d0-58ba-45a8-9b9f-deec6ff466cb\"}"},"ChecksumType":"String","ChecksumType.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ChecksumType\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"03dad6ed-b462-4e72-b65c-6af20d07b713\"}"},"Key":"String","Key.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Key\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"780a7bd6-d4cb-4b8f-a1a0-1cc196b759bf\"}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"7bdb8f78-536d-4665-aea5-1c970389e15c\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"ba4d71b9-f869-4e83-ad7a-09f9208a00d6\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD4504016a13edb21086ae757cecf330dc\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"5\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FD4504016a13edb21086ae757cecf330dc.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"7bdb8f78-536d-4665-aea5-1c970389e15c\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"ba4d71b9-f869-4e83-ad7a-09f9208a00d6\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD4504016a13edb21086ae757cecf330dc\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"5\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"}}</serialized_content>
+        <serialized_content>{"FlowDesigner:FD4504016a13edb21086ae757cecf330dc":{"$COCollectionField":[{"object":{"LastModified":"String","LastModified.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Last Modified\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"4e3d66f2-60a7-4d56-b4ff-53e04d6ef9be\"}"},"Owner":{"DisplayName":"String","DisplayName.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Display Name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"ed9674d2-1c32-4936-8a11-e0883757ce82\"}"},"ID":"String","ID.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ID\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"5816e1c4-6765-4916-a7da-0a95fe9ded33\"}"}},"Owner.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Owner\",\"mandatory\":\"false\",\"order\":\"8\",\"max_length\":\"0\",\"uiUniqueId\":\"a2ddf28e-43aa-448c-a196-a8f1ceea841e\"}"},"ETag":"String","ETag.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"ETag\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"0\",\"uiUniqueId\":\"0c4ff30a-e039-4ec4-b817-4399ec820acd\"}"},"Size":"Integer","Size.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Size\",\"mandatory\":\"false\",\"order\":\"7\",\"max_length\":\"0\",\"uiUniqueId\":\"b281cd5e-f1db-4599-8a14-4e79de6ccab7\"}"},"StorageClass":"String","StorageClass.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Storage Class\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"0\",\"uiUniqueId\":\"e75f0ae4-8b15-4e68-a308-d605178763f6\"}"},"ChecksumAlgorithm":"String","ChecksumAlgorithm.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Checksum Algorithm\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"0\",\"uiUniqueId\":\"1be97795-cc08-4edf-900a-88caf87fc765\"}"},"RestoreStatus":{"RestoreExpiryDate":"String","RestoreExpiryDate.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Expiry Date\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"0\",\"uiUniqueId\":\"ad1b65fc-f2c2-44b2-aede-27cd6cd58919\"}"},"IsRestoreInProgress":"Boolean","IsRestoreInProgress.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"True/False\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"boolean\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Is Restore In Progress\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"e8eec615-b1fe-4ba8-bd88-39d9588bb9f9\"}"}},"RestoreStatus.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Restore Status\",\"mandatory\":\"false\",\"order\":\"9\",\"max_length\":\"0\",\"uiUniqueId\":\"8c1c63d0-58ba-45a8-9b9f-deec6ff466cb\"}"},"ChecksumType":"String","ChecksumType.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Checksum Type\",\"mandatory\":\"false\",\"order\":\"6\",\"max_length\":\"0\",\"uiUniqueId\":\"03dad6ed-b462-4e72-b65c-6af20d07b713\"}"},"Key":"String","Key.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Key\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"0\",\"uiUniqueId\":\"780a7bd6-d4cb-4b8f-a1a0-1cc196b759bf\"}"}}}],"$COCollectionField.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"7bdb8f78-536d-4665-aea5-1c970389e15c\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"ba4d71b9-f869-4e83-ad7a-09f9208a00d6\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD4504016a13edb21086ae757cecf330dc\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"5\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"},"$COCollectionField.$field_facets":{"SimpleMapFacet":"{\"up-shift-collection-level\":\"true\"}"}},"FlowDesigner:FD4504016a13edb21086ae757cecf330dc.$type_facets":{"SimpleMapFacet":"{\"sourceId\":\"7bdb8f78-536d-4665-aea5-1c970389e15c\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"Objects\",\"mandatory\":\"false\",\"child_name\":\"object\",\"uiUniqueId\":\"ba4d71b9-f869-4e83-ad7a-09f9208a00d6\",\"uiTypeLabel\":\"Array.Object\",\"co_type_name\":\"FD4504016a13edb21086ae757cecf330dc\",\"child_label\":\"Object\",\"child_type_label\":\"Object\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"sourceType\":\"step\",\"sourceUiUniqueId\":\"58fc7dc9-071f-464e-821f-5a458ae010c1\",\"hint\":\"\",\"uiType\":\"array.object\",\"child_type\":\"object\",\"order\":\"5\",\"max_length\":\"65000\",\"child_uiUniqueId\":\"b7e646e7-8dc1-4041-9e9e-50cc5f4770ab\"}"}}</serialized_content>
         <sys_class_name>sys_complex_object</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 05:57:18</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>4904016ac3edb210ea991d0ed40131dc</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -4845,7 +4918,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:14</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:08</sys_updated_on>
         <type>complex_object_collection</type>
     </sys_complex_object>
     <sys_hub_action_output action="INSERT_OR_UPDATE">
@@ -4939,7 +5012,7 @@
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=034b036b-c02a-463b-b8a9-b87c6c41fc1b</attributes>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=choice,uiTypeLabel=Choice,uiUniqueId=034b036b-c02a-463b-b8a9-b87c6c41fc1b</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -4947,13 +5020,13 @@
 	return '';  // return the calculated value
 
 })(current);]]></calculation>
-        <choice/>
+        <choice>1</choice>
         <choice_field/>
         <choice_table/>
         <column_label/>
         <comments/>
         <create_roles/>
-        <default_value/>
+        <default_value>success</default_value>
         <defaultsort/>
         <delete_roles/>
         <dependent/>
@@ -4963,8 +5036,8 @@
         <dynamic_creation_script/>
         <dynamic_default_value/>
         <dynamic_ref_qual/>
-        <element>status_code</element>
-        <element_prototype display_value="Status Code" element="status_code" name="var__m_sys_flow_step_definition_output_07a762fb47222200b4fad7527c9a7129">a053077347622200b4fad7527c9a716e</element_prototype>
+        <element>status1</element>
+        <element_prototype/>
         <element_reference>false</element_reference>
         <foreign_database/>
         <formula/>
@@ -4973,10 +5046,10 @@
         <help/>
         <hint/>
         <internal_link/>
-        <internal_type display_value="Integer">integer</internal_type>
-        <label>Status Code</label>
-        <mandatory>false</mandatory>
-        <max_length>40</max_length>
+        <internal_type display_value="Choice">choice</internal_type>
+        <label>Status</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
         <model display_value="Look up Objects by Bucket Stream">e09a5bb1c3213690ea991d0ed4013156</model>
         <model_id>e09a5bb1c3213690ea991d0ed4013156</model_id>
         <model_table>sys_hub_action_type_snapshot</model_table>
@@ -4998,16 +5071,16 @@
         <staged>false</staged>
         <sys_class_name>sys_hub_action_output</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-02 09:26:28</sys_created_on>
-        <sys_id>e9b02f31c3613690ea991d0ed40131ea</sys_id>
-        <sys_mod_count>15</sys_mod_count>
+        <sys_created_on>2025-12-05 08:21:20</sys_created_on>
+        <sys_id>bc9e62b6c36d7610ea991d0ed401311d</sys_id>
+        <sys_mod_count>9</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:14</sys_updated_on>
+        <sys_updated_on>2025-12-09 02:57:08</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -5020,8 +5093,21 @@
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_action_output>
-    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e9b02f31c3613690ea991d0ed40131ea"/>
-    <sys_hub_input_scripts action="delete_multiple" query="instance=e9b02f31c3613690ea991d0ed40131ea"/>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=bc9e62b6c36d7610ea991d0ed401311d"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=bc9e62b6c36d7610ea991d0ed401311d^sys_idNOT IN059e62b6c36d7610ea991d0ed4013165"/>
+    <sys_hub_input_scripts action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <input_name>status1</input_name>
+        <instance>bc9e62b6c36d7610ea991d0ed401311d</instance>
+        <referenced_table>sys_hub_action_output</referenced_table>
+        <script>{"status1":{"scriptActive":true,"script":"return fd_data._2__list_objects.status_code \u003d\u003d 200 ? \"success\" : \"error\";"}}</script>
+        <sys_created_by>khoi.lu</sys_created_by>
+        <sys_created_on>2025-12-05 08:21:21</sys_created_on>
+        <sys_id>059e62b6c36d7610ea991d0ed4013165</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>khoi.lu</sys_updated_by>
+        <sys_updated_on>2025-12-06 05:49:59</sys_updated_on>
+    </sys_hub_input_scripts>
     <sys_hub_pill_compound action="delete_multiple" query="attached_to=e09a5bb1c3213690ea991d0ed4013156^sys_idNOT IN1cd36d26c325f210ea991d0ed4013182,50d36d26c325f210ea991d0ed4013183"/>
     <sys_hub_pill_compound action="INSERT_OR_UPDATE">
         <attached_to>e09a5bb1c3213690ea991d0ed4013156</attached_to>
@@ -5067,21 +5153,7 @@
         <sys_updated_by>khoi.lu</sys_updated_by>
         <sys_updated_on>2025-12-02 08:59:40</sys_updated_on>
     </sys_hub_action_status_metadata>
-    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=fc9a9bb1c3213690ea991d0ed401314f^sys_idNOT IN1cd36d26c325f210ea991d0ed4013183"/>
-    <sys_hub_status_condition action="INSERT_OR_UPDATE">
-        <action_status_metadata_id display_value="Created 02/12/2025 15:59:40">fc9a9bb1c3213690ea991d0ed401314f</action_status_metadata_id>
-        <condition>{{step[e5f06b02-dee8-4fb9-b07e-3136d97b3756].status_code}}!=200</condition>
-        <dont_treat_as_error>false</dont_treat_as_error>
-        <label>Calling API fails</label>
-        <order>1</order>
-        <status>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{\\\"code\\\":\\\"{{step[e5f06b02-dee8-4fb9-b07e-3136d97b3756].status_code}}\\\"}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{\\\"message\\\":\\\"{{step[7bdb8f78-536d-4665-aea5-1c970389e15c].message}}\\\"}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</status>
-        <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-04 08:16:14</sys_created_on>
-        <sys_id>1cd36d26c325f210ea991d0ed4013183</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 08:16:14</sys_updated_on>
-    </sys_hub_status_condition>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=fc9a9bb1c3213690ea991d0ed401314f"/>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>bucket_name</element>
         <help/>
@@ -5313,17 +5385,17 @@
         <url_target/>
     </sys_documentation>
     <sys_documentation action="INSERT_OR_UPDATE">
-        <element>status_code</element>
+        <element>status1</element>
         <help/>
         <hint/>
-        <label>Status Code</label>
+        <label>Status</label>
         <language>en</language>
         <name>var__m_sys_hub_action_output_e09a5bb1c3213690ea991d0ed4013156</name>
         <plural/>
         <sys_class_name>sys_documentation</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-02 09:26:28</sys_created_on>
-        <sys_id>e5b02f31c3613690ea991d0ed40131f0</sys_id>
+        <sys_created_on>2025-12-05 08:21:21</sys_created_on>
+        <sys_id>b89e62b6c36d7610ea991d0ed4013143</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
@@ -5331,7 +5403,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-02 09:26:28</sys_updated_on>
+        <sys_updated_on>2025-12-05 08:21:21</sys_updated_on>
         <url/>
         <url_target/>
     </sys_documentation>
@@ -5358,7 +5430,69 @@
         <url/>
         <url_target/>
     </sys_documentation>
-    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_e09a5bb1c3213690ea991d0ed4013156"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_action_output_e09a5bb1c3213690ea991d0ed4013156^sys_idNOT IN3c9e62b6c36d7610ea991d0ed4013122,fc9e62b6c36d7610ea991d0ed4013124,fc9e62b6c36d7610ea991d0ed4013125"/>
+    <sys_choice field="status1" table="var__m_sys_hub_action_output_e09a5bb1c3213690ea991d0ed4013156">
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status1</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>-- None --</label>
+            <language>en</language>
+            <name>var__m_sys_hub_action_output_e09a5bb1c3213690ea991d0ed4013156</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>khoi.lu</sys_created_by>
+            <sys_created_on>2025-12-05 08:21:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3c9e62b6c36d7610ea991d0ed4013122</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>khoi.lu</sys_updated_by>
+            <sys_updated_on>2025-12-05 08:21:20</sys_updated_on>
+            <value/>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status1</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Success</label>
+            <language>en</language>
+            <name>var__m_sys_hub_action_output_e09a5bb1c3213690ea991d0ed4013156</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>khoi.lu</sys_created_by>
+            <sys_created_on>2025-12-05 08:21:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fc9e62b6c36d7610ea991d0ed4013124</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>khoi.lu</sys_updated_by>
+            <sys_updated_on>2025-12-05 08:21:21</sys_updated_on>
+            <value>success</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>status1</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Error</label>
+            <language>en</language>
+            <name>var__m_sys_hub_action_output_e09a5bb1c3213690ea991d0ed4013156</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>khoi.lu</sys_created_by>
+            <sys_created_on>2025-12-05 08:21:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fc9e62b6c36d7610ea991d0ed4013125</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>khoi.lu</sys_updated_by>
+            <sys_updated_on>2025-12-05 08:21:21</sys_updated_on>
+            <value>error</value>
+        </sys_choice>
+    </sys_choice>
     <sys_hub_action_type_definition action="UPDATE">
         <sys_id>8198db7dc3edf290ea991d0ed40131e3</sys_id>
         <latest_snapshot>e09a5bb1c3213690ea991d0ed4013156</latest_snapshot>
