@@ -4,7 +4,7 @@
         <acls/>
         <action_status/>
         <action_template/>
-        <active>true</active>
+        <active>false</active>
         <annotation/>
         <attributes>{labelCacheCleanUpExecuted=true}</attributes>
         <authored_on_release_version>28100</authored_on_release_version>
@@ -31,7 +31,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>06365b79c3edf290ea991d0ed40131a0</sys_id>
-        <sys_mod_count>28</sys_mod_count>
+        <sys_mod_count>29</sys_mod_count>
         <sys_name>List Buckets</sys_name>
         <sys_overrides/>
         <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
@@ -39,7 +39,7 @@
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_06365b79c3edf290ea991d0ed40131a0</sys_update_name>
         <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-03 03:00:44</sys_updated_on>
+        <sys_updated_on>2025-12-09 13:16:02</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
