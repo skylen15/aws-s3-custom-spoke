@@ -43,6 +43,7 @@
 3. From the Credentials tab, click New.
 4. Select AWS Credentials.
 5. On the form, fill these values.
+   
 | Field                    | Value required                                                                      |
 |--------------------------|-------------------------------------------------------------------------------------|
 | Name                     | Name to uniquely identify the connection record. For example, enter S3 Credentials. |
@@ -51,4 +52,5 @@
 | Secret Access Key        | Secret Access Key of your AWS account created at step 3.                            |
 | Credential alias         | x_707440_aws_s3.Amazon_S3                                                           |
 | Authentication Algorithm | Custom authentication algorithm for outbound signing requests. Select AWS S3 Auth.  |
+
 6. Click Submit.
