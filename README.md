@@ -1,7 +1,7 @@
 ## Before you begin
 1. You will need an AWS Account as root user.
 2. You need permissions in AWS to create an S3 bucket and an IAM user/policy.
-3. In ServiceNow instance, you must have the following steps: REST, Payload Builder, Script, Dynamic Inputs.
+3. In ServiceNow instance, you must have the following steps: REST, Payload Builder, Script, Dynamic Inputs. Install Integration Hub Enterprise pack.
 
 ## Instruction
 
