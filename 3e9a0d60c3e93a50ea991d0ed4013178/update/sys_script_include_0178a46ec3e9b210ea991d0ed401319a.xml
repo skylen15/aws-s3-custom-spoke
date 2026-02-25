@@ -10,6 +10,7 @@
         <name>RESTHelpers</name>
         <sandbox_callable>false</sandbox_callable>
         <script><![CDATA[var RESTHelpers = Class.create();
+RESTHelpers.isDebugging = gs.getProperty("x_707440_aws_s3.script_debug_enabled", "false") === "true";
 /**
  * Parse XML Response from REST API call
  * @param {string | null} xmlResponse - The response body from AWS REST API
@@ -20,7 +21,7 @@
  */
 RESTHelpers.parseXMLResponse = function(xmlResponse, prefix = "[REST API Call]") {
     const jsonResponse = gs.xmlToJSON(xmlResponse || "");
-    if (gs.getProperty("x_707440_aws_s3.script_debug_enabled", "false") === "true") {
+    if (RESTHelpers.isDebugging) {
         gs.info("[x_707440_aws_s3.RESTHelpers.parseXMLResponse] {0} Response: {1}", prefix, JSON.stringify(jsonResponse, null, "\t"));
     }
     const errMessage = jsonResponse["Error"] ? jsonResponse["Error"]["Message"] : "";
@@ -46,18 +47,72 @@ RESTHelpers.getBucketRegion = function(bucketName) {
         .run();
     const actionOutputs = result.getOutputs();
     return actionOutputs["bucket_region"];
+};
+
+/**
+ * Convert value to plain array
+ * @param {object} value - The input value
+ * @returns {Array}
+ */
+RESTHelpers.toArray = function(value) {
+    if (!value) {
+        return [];
+    }
+
+    return Array.isArray(value) ? value : [value];
+};
+
+/**
+ * The input of HeadBucket API call.
+ * @typedef {Object} IHeadBucketRequest
+ * @property {string} endpoint - The endpoint to send request
+ * @property {string} credential - The sys_id of credential record
+ * 
+ * Make a REST API to get the region of bucket
+ * @param {IHeadBucketRequest} inputs - The input value
+ * @returns {string} The region of the bucket
+ */
+RESTHelpers.headBucket = function(inputs) {
+    var httpRequestData = new sn_auth.HttpRequestData();
+    httpRequestData.setEndpoint(inputs.endpoint);
+    httpRequestData.setService("s3");
+    httpRequestData.setHttpMethod("HEAD");
+    httpRequestData.addHeader("x-amz-content-sha256", "UNSIGNED-PAYLOAD");
+    var credentials = new sn_cc.StandardCredentialsProvider().getAuthCredentialByID(inputs.credential);
+    var signingAPI = new sn_auth.RequestAuthAPI(httpRequestData, credentials);
+    var output = signingAPI.generateAuth();
+    var signedRequestHeaders = output.getHeaderMap();
+
+    if (RESTHelpers.isDebugging) {
+        gs.info("[x_707440_aws_s3.RESTHelpers.headBucket] Output: {0} - Headers: {1}", JSON.stringify(output, null, "\t"), JSON.stringify(signedRequestHeaders, null, "\t"));
+    }
+
+    var sm = new sn_ws.RESTMessageV2();
+    sm.setEndpoint(httpRequestData.getEndpoint());
+    sm.setHttpMethod(httpRequestData.getHttpMethod());
+    for (var header in signedRequestHeaders) {
+        sm.setRequestHeader(header, signedRequestHeaders[header]);
+    }
+    var response = sm.execute();
+    var responseHeaders = response.getHeaders();
+
+	if (RESTHelpers.isDebugging) {
+        gs.info("[x_707440_aws_s3.RESTHelpers.headBucket] Headers: {0}", JSON.stringify(responseHeaders, null, "\t"));
+    }
+
+    return responseHeaders["x-amz-bucket-region"];
 };]]></script>
         <sys_class_name>sys_script_include</sys_class_name>
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 04:02:58</sys_created_on>
         <sys_id>0178a46ec3e9b210ea991d0ed401319a</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>13</sys_mod_count>
         <sys_name>RESTHelpers</sys_name>
         <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name>sys_script_include_0178a46ec3e9b210ea991d0ed401319a</sys_update_name>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-09 05:00:52</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:48:07</sys_updated_on>
     </sys_script_include>
 </record_update>

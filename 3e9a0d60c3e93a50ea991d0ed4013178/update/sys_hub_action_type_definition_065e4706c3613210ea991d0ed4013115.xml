@@ -31,15 +31,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>065e4706c3613210ea991d0ed4013115</sys_id>
-        <sys_mod_count>21</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_name>Get Region Of Bucket</sys_name>
         <sys_overrides/>
         <sys_package display_value="AWS S3" source="x_707440_aws_s3">3e9a0d60c3e93a50ea991d0ed4013178</sys_package>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_065e4706c3613210ea991d0ed4013115</sys_update_name>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-09 13:15:58</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 06:02:12</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -53,10 +53,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-03 02:48:32</sys_created_on>
         <sys_id>0a3f0b86c3613210ea991d0ed4013169</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-05 02:56:03</sys_updated_on>
-        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:44:31</sys_updated_on>
+        <value>{"version":"1.0","serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"4adfb7bc-9d67-498d-88d0-8d6c3d584fed\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</value>
         <variable display_value="Action Status">463f0b86c3613210ea991d0ed4013145</variable>
     </sys_variable_value>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -197,10 +197,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 03:12:15</sys_created_on>
         <sys_id>9b3e9ce6c3a9b210ea991d0ed40131ae</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 03:49:44</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:44:31</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=9b3e9ce6c3a9b210ea991d0ed40131ae"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -225,45 +225,16 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 03:12:15</sys_created_on>
         <sys_id>d73e9ce6c3a9b210ea991d0ed40131e0</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 03:12:15</sys_updated_on>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:44:31</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-    var httpRequestData = new sn_auth.HttpRequestData();&#13;
-    httpRequestData.setEndpoint(inputs.endpoint);&#13;
-    httpRequestData.setService('s3');&#13;
-    httpRequestData.setHttpMethod("HEAD");&#13;
-    httpRequestData.addHeader('x-amz-content-sha256' , 'UNSIGNED-PAYLOAD' );&#13;
-    var credentials = new sn_cc.StandardCredentialsProvider().getAuthCredentialByID(inputs.credential);&#13;
-    var signingAPI = new sn_auth.RequestAuthAPI(httpRequestData, credentials);&#13;
-    var output = signingAPI.generateAuth();&#13;
-    var signedRequestHeaders = output.getHeaderMap();&#13;
-    var sm = new sn_ws.RESTMessageV2();&#13;
-    sm.setEndpoint(httpRequestData.getEndpoint());&#13;
-    sm.setHttpMethod(httpRequestData.getHttpMethod());&#13;
-    for (var header in signedRequestHeaders){&#13;
-        sm.setRequestHeader(header, signedRequestHeaders[header]);&#13;
-    }&#13;
-    var response = sm.execute();&#13;
-    var responseHeaders = response.getHeaders();&#13;
-    outputs.bucket_region = responseHeaders["x-amz-bucket-region"]&#13;
+    outputs.bucket_region = x_707440_aws_s3.RESTHelpers.headBucket(inputs);&#13;
 })(inputs, outputs);&#13;
 </value>
         <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=9b3e9ce6c3a9b210ea991d0ed40131ae"/>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>application</field>
-        <id>9b3e9ce6c3a9b210ea991d0ed40131ae</id>
-        <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-04 03:12:15</sys_created_on>
-        <sys_id>9b3e9ce6c3a9b210ea991d0ed40131df</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 03:12:15</sys_updated_on>
-        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
-        <value/>
-    </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>credential</field>
         <id>9b3e9ce6c3a9b210ea991d0ed40131ae</id>
@@ -291,12 +262,12 @@
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>script</field>
         <id>9b3e9ce6c3a9b210ea991d0ed40131ae</id>
-        <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-04 03:12:15</sys_created_on>
-        <sys_id>df3e9ce6c3a9b210ea991d0ed40131df</sys_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-25 05:44:31</sys_created_on>
+        <sys_id>070dd09547533a10ca52fe02d16d43ba</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 03:12:15</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:44:31</sys_updated_on>
         <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
         <value/>
     </sys_element_mapping>
@@ -670,9 +641,9 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-03 02:48:31</sys_created_on>
         <sys_id>4e3fc786c3613210ea991d0ed40131d5</sys_id>
-        <sys_mod_count>11</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-05 02:58:52</sys_updated_on>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:49:29</sys_updated_on>
     </sys_hub_action_input_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=4e3fc786c3613210ea991d0ed40131d5"/>
     <sys_hub_action_output action="delete_multiple" query="model=065e4706c3613210ea991d0ed4013115^sys_idNOT IN463f0b86c3613210ea991d0ed4013145,4e3f0b86c3613210ea991d0ed4013159,5af6e06ac3e9b210ea991d0ed401317a"/>
@@ -828,14 +799,14 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-03 02:48:32</sys_created_on>
         <sys_id>4e3f0b86c3613210ea991d0ed4013159</sys_id>
-        <sys_mod_count>21</sys_mod_count>
+        <sys_mod_count>25</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-05 02:58:53</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:49:29</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -950,18 +921,18 @@
     </sys_hub_action_status_metadata>
     <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=0e3f0b86c3613210ea991d0ed401316b^sys_idNOT IN731465bac3e17610ea991d0ed40131a6"/>
     <sys_hub_status_condition action="INSERT_OR_UPDATE">
-        <action_status_metadata_id display_value="Created 03/12/2025 09:48:32">0e3f0b86c3613210ea991d0ed401316b</action_status_metadata_id>
+        <action_status_metadata_id display_value="Created 2025-12-02 18:48:32">0e3f0b86c3613210ea991d0ed401316b</action_status_metadata_id>
         <condition>{{step[a305aabb-cf7d-4f2f-9283-bbf253599df1].status}}=1</condition>
         <dont_treat_as_error>false</dont_treat_as_error>
         <label/>
         <order>1</order>
-        <status>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</status>
+        <status>{"version":"1.0","serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"4adfb7bc-9d67-498d-88d0-8d6c3d584fed\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</status>
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-05 02:56:03</sys_created_on>
         <sys_id>731465bac3e17610ea991d0ed40131a6</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-05 02:56:03</sys_updated_on>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:44:31</sys_updated_on>
     </sys_hub_status_condition>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>bucket_name</element>
@@ -1083,17 +1054,17 @@
     <sys_hub_action_plan action="INSERT_OR_UPDATE">
         <action_id display_value="Get Region Of Bucket">065e4706c3613210ea991d0ed4013115</action_id>
         <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_hub_action_plan","id":"4917686ac3e9b210ea991d0ed4013194","name":"plan","plan_signature":null}}</plan>
-        <snapshot>35c4213ec3e17610ea991d0ed4013194</snapshot>
+        <snapshot>9c3ed81947533a10ca52fe02d16d4363</snapshot>
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 03:50:52</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>4917686ac3e9b210ea991d0ed4013194</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-05 02:58:55</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:49:32</sys_updated_on>
     </sys_hub_action_plan>
     <sys_hub_action_type_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
@@ -1159,10 +1130,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 03:50:52</sys_created_on>
         <sys_id>4917686ac3e9b210ea991d0ed401313d</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-05 02:58:55</sys_updated_on>
-        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:49:31</sys_updated_on>
+        <value>{"version":"1.0","serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"4adfb7bc-9d67-498d-88d0-8d6c3d584fed\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</value>
         <variable display_value="Action Status">3017686ac3e9b210ea991d0ed401311a</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=7017286ac3e9b210ea991d0ed4013175"/>
@@ -1289,10 +1260,10 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 03:50:51</sys_created_on>
         <sys_id>f017286ac3e9b210ea991d0ed40131aa</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 03:50:51</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:49:31</sys_updated_on>
     </sys_hub_step_instance>
     <sys_variable_value action="delete_multiple" query="document_key=f017286ac3e9b210ea991d0ed40131aa"/>
     <sys_variable_value action="INSERT_OR_UPDATE">
@@ -1303,28 +1274,11 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 03:50:51</sys_created_on>
         <sys_id>3017686ac3e9b210ea991d0ed401310c</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 03:50:51</sys_updated_on>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:49:31</sys_updated_on>
         <value>(function execute(inputs, outputs) {&#13;
-    var httpRequestData = new sn_auth.HttpRequestData();&#13;
-    httpRequestData.setEndpoint(inputs.endpoint);&#13;
-    httpRequestData.setService('s3');&#13;
-    httpRequestData.setHttpMethod("HEAD");&#13;
-    httpRequestData.addHeader('x-amz-content-sha256' , 'UNSIGNED-PAYLOAD' );&#13;
-    var credentials = new sn_cc.StandardCredentialsProvider().getAuthCredentialByID(inputs.credential);&#13;
-    var signingAPI = new sn_auth.RequestAuthAPI(httpRequestData, credentials);&#13;
-    var output = signingAPI.generateAuth();&#13;
-    var signedRequestHeaders = output.getHeaderMap();&#13;
-    var sm = new sn_ws.RESTMessageV2();&#13;
-    sm.setEndpoint(httpRequestData.getEndpoint());&#13;
-    sm.setHttpMethod(httpRequestData.getHttpMethod());&#13;
-    for (var header in signedRequestHeaders){&#13;
-        sm.setRequestHeader(header, signedRequestHeaders[header]);&#13;
-    }&#13;
-    var response = sm.execute();&#13;
-    var responseHeaders = response.getHeaders();&#13;
-    outputs.bucket_region = responseHeaders["x-amz-bucket-region"]&#13;
+    outputs.bucket_region = x_707440_aws_s3.RESTHelpers.headBucket(inputs);&#13;
 })(inputs, outputs);&#13;
 </value>
         <variable display_value="Script">71aa7f6647032200b4fad7527c9a719b</variable>
@@ -1344,18 +1298,6 @@
         <variable display_value="MID Application">f5e56d79b3101300176b051a16a8dce4</variable>
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="id=f017286ac3e9b210ea991d0ed40131aa"/>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>application</field>
-        <id>f017286ac3e9b210ea991d0ed40131aa</id>
-        <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-04 03:50:51</sys_created_on>
-        <sys_id>f017686ac3e9b210ea991d0ed401310b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 03:50:51</sys_updated_on>
-        <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
-        <value/>
-    </sys_element_mapping>
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>credential</field>
         <id>f017286ac3e9b210ea991d0ed40131aa</id>
@@ -1383,12 +1325,12 @@
     <sys_element_mapping action="INSERT_OR_UPDATE">
         <field>script</field>
         <id>f017286ac3e9b210ea991d0ed40131aa</id>
-        <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-04 03:50:51</sys_created_on>
-        <sys_id>3817686ac3e9b210ea991d0ed401310b</sys_id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-25 05:49:31</sys_created_on>
+        <sys_id>9c3ed81947533a10ca52fe02d16d4321</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-04 03:50:51</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:49:31</sys_updated_on>
         <table>var__m_sys_flow_step_definition_input_106afb6647032200b4fad7527c9a71e7</table>
         <value/>
     </sys_element_mapping>
@@ -1762,9 +1704,9 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 03:50:51</sys_created_on>
         <sys_id>7017286ac3e9b210ea991d0ed4013190</sys_id>
-        <sys_mod_count>2</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-05 02:58:54</sys_updated_on>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:49:30</sys_updated_on>
     </sys_hub_action_input_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=7017286ac3e9b210ea991d0ed4013190"/>
     <sys_hub_action_output action="delete_multiple" query="model=7017286ac3e9b210ea991d0ed4013175^sys_idNOT IN3017686ac3e9b210ea991d0ed401311a,4917686ac3e9b210ea991d0ed4013120,f817686ac3e9b210ea991d0ed4013112"/>
@@ -1920,14 +1862,14 @@
         <sys_created_by>khoi.lu</sys_created_by>
         <sys_created_on>2025-12-04 03:50:52</sys_created_on>
         <sys_id>4917686ac3e9b210ea991d0ed4013120</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="AWS S3">3e9a0d60c3e93a50ea991d0ed4013178</sys_scope>
         <sys_update_name/>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-05 02:58:54</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:49:31</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -2040,20 +1982,20 @@
         <sys_updated_by>khoi.lu</sys_updated_by>
         <sys_updated_on>2025-12-04 03:50:52</sys_updated_on>
     </sys_hub_action_status_metadata>
-    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=8117686ac3e9b210ea991d0ed4013140^sys_idNOT IN71c4213ec3e17610ea991d0ed4013194"/>
+    <sys_hub_status_condition action="delete_multiple" query="action_status_metadata_id=8117686ac3e9b210ea991d0ed4013140^sys_idNOT IN1c3ed81947533a10ca52fe02d16d4361"/>
     <sys_hub_status_condition action="INSERT_OR_UPDATE">
-        <action_status_metadata_id display_value="Created 04/12/2025 10:50:52">8117686ac3e9b210ea991d0ed4013140</action_status_metadata_id>
+        <action_status_metadata_id display_value="Created 2025-12-03 19:50:52">8117686ac3e9b210ea991d0ed4013140</action_status_metadata_id>
         <condition>{{step[a305aabb-cf7d-4f2f-9283-bbf253599df1].status}}=1</condition>
         <dont_treat_as_error>false</dont_treat_as_error>
         <label/>
         <order>1</order>
-        <status>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"mapped\":\"{}\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"794bc342-9c9d-444b-a3f2-dd4b6a5a0173\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</status>
-        <sys_created_by>khoi.lu</sys_created_by>
-        <sys_created_on>2025-12-05 02:58:55</sys_created_on>
-        <sys_id>71c4213ec3e17610ea991d0ed4013194</sys_id>
+        <status>{"version":"1.0","serializationFormat":"JSON","complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"4adfb7bc-9d67-498d-88d0-8d6c3d584fed\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}}}</status>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-25 05:49:31</sys_created_on>
+        <sys_id>1c3ed81947533a10ca52fe02d16d4361</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>khoi.lu</sys_updated_by>
-        <sys_updated_on>2025-12-05 02:58:55</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-25 05:49:31</sys_updated_on>
     </sys_hub_status_condition>
     <sys_documentation action="INSERT_OR_UPDATE">
         <element>bucket_name</element>
@@ -2174,6 +2116,6 @@
     <sys_hub_action_type_definition action="UPDATE">
         <sys_id>065e4706c3613210ea991d0ed4013115</sys_id>
         <latest_snapshot>7017286ac3e9b210ea991d0ed4013175</latest_snapshot>
-        <compiler_build>glide-zurich-07-01-2025__patch2-09-24-2025_10-12-2025_0904.zip</compiler_build>
+        <compiler_build>glide-zurich-07-01-2025__patch6-01-16-2026_02-02-2026_1554.zip</compiler_build>
     </sys_hub_action_type_definition>
 </record_update>
